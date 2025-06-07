@@ -1,4 +1,4 @@
-Non-Radiative Code
+Non-Radiative Code Interfaced with QuantumESPRESSO
 ===================================
 
 Description
